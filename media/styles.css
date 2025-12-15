@@ -1,0 +1,29 @@
+body {
+	background-color: hsl(216, 28%, 7%);
+	color: #fff;
+	font-size: 18px;
+	font-family: monospace;
+	margin: 0;
+	padding: 10px;
+}
+
+#terminal {
+	padding: 10px;
+	height: 90vh;
+	overflow-y: auto;
+}
+
+.line {
+	margin: 2px 0;
+}
+.keyword {
+	color: #4fc3f7; /* celeste */
+}
+
+.warn {
+	color: #fbc02d; /* amarillo */
+}
+
+.number {
+	color: #00e676; /* verde */
+}
